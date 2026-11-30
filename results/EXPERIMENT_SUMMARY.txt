@@ -1,0 +1,31 @@
+
+PROJECT: Transformer-Enhanced MCCWT-Net for Multivariate Time-Series Forecasting
+DATASET: ETTh2
+INPUT LENGTH: 96
+PREDICTION LENGTH: 96
+DEVICE: Tesla T4
+
+EXPERIMENTAL RESULTS
+                        Model  Test MSE  Test MAE  Best Validation Loss
+                     Baseline 24.795994  3.533096              0.720213
+                  Transformer 30.084373  3.852724              0.956678
+Transformer + Adaptive Fusion 31.605642  3.914064              0.956860
+
+OBSERVATION:
+The baseline achieved the lowest test MSE and MAE in this experiment.
+The Transformer and Transformer + Adaptive Fusion variants did not
+outperform the baseline. Further tuning and validation are required.
+
+IMPLEMENTATION NOTE:
+These are experimental prototypes inspired by the described MCCWT-Net
+architecture. They are not a verified integration of the original
+MCCWT-Net source code.
+
+FILES:
+- final_three_model_comparison.csv
+- final_three_model_comparison.png
+- per_channel_model_comparison.csv
+- adaptive_OT_prediction.png
+- final_baseline_model.pth
+- final_transformer_model.pth
+- final_adaptive_model.pth
